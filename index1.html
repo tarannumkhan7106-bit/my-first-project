@@ -6,19 +6,27 @@
     <title>Document</title>
 </head>
 <body>
-     <main class="portal">
+    <main class="portal">
 
         <!-- LEFT SIDE -->
         <section class="login-section">
 
+            <!-- LOGO SECTION -->
             <header class="logo">
-                <div class="logo-icon"></div>
+
+                <div class="logo-icon">
+                    <img src="images/techops-logo.png" alt="TechOps Logo">
+                </div>
+
                 <div>
                     <h2>TECHOPS <span>OS</span></h2>
                     <p>B2B ENGINEERING INFRASTRUCTURE</p>
                 </div>
+
             </header>
 
+
+            <!-- LOGIN CONTENT -->
             <div class="login-content">
 
                 <p class="tagline">DEDICATED B2B WORKSPACE</p>
@@ -29,56 +37,121 @@
                     Sign in to access your dedicated workspace.
                 </p>
 
+
+                <!-- LOGIN TABS -->
                 <div class="tabs">
-                    <button>Workspace Password</button>
-                    <button>Magic Link</button>
+
+                    <button type="button">
+                        Workspace Password
+                    </button>
+
+                    <button type="button">
+                        Magic Link
+                    </button>
+
                 </div>
 
+
+                <!-- LOGIN FORM -->
                 <form>
 
-                    <label>Work Email</label>
-                    <input type="email"
-                    placeholder="client@company.com">
+                    <div class="form-group">
 
-                    <label>Workspace Password</label>
-                    <input type="password"
-                    placeholder="Enter your password">
+                        <label for="email">Work Email</label>
 
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="client@company.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="password">
+                            Workspace Password
+                        </label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- REMEMBER SECTION -->
                     <div class="remember">
+
                         <label>
                             <input type="checkbox">
                             Keep session active
                         </label>
+
                     </div>
 
-                    <button class="login-btn">
+
+                    <!-- LOGIN BUTTON -->
+                    <button type="submit" class="login-btn">
                         AUTHENTICATE SESSION →
                     </button>
 
                 </form>
+
             </div>
 
+
+            <!-- FOOTER -->
             <footer>
                 🔒 Provisioned access only.
+                Contact your Delivery Lead for credential resets.
             </footer>
 
         </section>
 
 
+
         <!-- RIGHT SIDE -->
         <section class="showcase">
 
+
+            <!-- SYSTEM STATUS -->
             <div class="system-status">
-                ● ALL SYSTEMS OPERATIONAL
+                <span>●</span>
+                ALL SYSTEMS OPERATIONAL
             </div>
 
+
+            <!-- SECURITY CARD -->
             <div class="security-card">
 
-                <h3>VERIFIED CLIENT PASS</h3>
+                <div class="card-header">
 
-                <div class="cube">⬡</div>
+                    <h3>VERIFIED CLIENT PASS</h3>
 
+                    <span class="verified">
+                        VERIFIED
+                    </span>
+
+                </div>
+
+
+                <!-- SECURITY IMAGE -->
+                <div class="cube">
+
+                   
+
+                </div>
+
+
+                <!-- CARD INFORMATION -->
                 <div class="card-info">
+
                     <div>
                         <small>WORKSPACE TENANT</small>
                         <p>FINEDGE CORP</p>
@@ -88,17 +161,32 @@
                         <small>SOW LOCK</small>
                         <p>V1.0 VERIFIED</p>
                     </div>
+
                 </div>
 
             </div>
 
+
+
+            <!-- BOTTOM STATUS -->
             <div class="sprint">
-                SPRINT 02 | 68% LIVE
+
+                <p>
+                    SPRINT 02
+                    <span>68% LIVE</span>
+                </p>
+
+                <p>
+                    ENCRYPTED VAULT
+                    <span>ACTIVE</span>
+                </p>
+
             </div>
 
         </section>
 
     </main>
+
 
 </body>
 </html>

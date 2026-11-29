@@ -3,56 +3,352 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TechOps OS v1.0 — Client Command Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
 </head>
 <body>
-    <main class="portal">
 
-     <section class="login-section">
-          <div class="headin">
-              <h1>TECHOPS OS</h1>
-              <p>B2B Engineering Infrastructure</p>
-              <h5>v1.0 LIVE</h5>
-          </div>
-        
-          <div class="headin2">
-              <p class="tagline">DEDICATED B2B WORKSPACE</p>
-              <h1>CLIENT COMMAND PORTAL</h1>
-              <p>Sign in with your provisioned workspace password or request an instant single-use magic link.</p>
-         
-              <div class="button">
-                  <button>Workspace Password</button>
-                  <button>1-Click Magic Link</button>
-              </div>
+<div class="cyber-background">
+    <div class="dot-grid"></div>
+    <div class="glow glow-top"></div>
+    <div class="glow glow-bottom"></div>
+</div>
 
-             <form>
-                 <label class="left">Work Email</label>
-                 <button class="right">Use Demo Client</button>
-                 <input type="email"
-                 placeholder="client@company.com">
-            
-                 <label class="left1">Workspace Password</label>
-                 <button class="right1">Reset password?</button>
-                 <input type="password"
-                 placeholder="Enter your password">
+<main class="portal">
 
-                 <div class="remember">
-                     <label>
-                          <input type="checkbox">
-                         Keep session active
-                     </label>
-                     <p class="role">ROLE: CLIENT</p>
-                 </div>
+    <!-- LEFT LOGIN PANEL -->
+    <section class="login-panel">
 
-                 <button class="login-btn">
-                     AUTHENTICATE SESSION →
-                 </button>
-             </form>
-         </div>
-             <footer>
-                🔒Provisioned access only. Contact your Delivery Lead for credential resets.
-             </footer>
-     </section>
-  </main>
+        <header class="brand-header">
+            <div class="brand">
+                <div class="logo">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="7.5" height="7.5" rx="2"/>
+                        <rect x="13.5" y="3" width="7.5" height="7.5" rx="3.75"/>
+                        <rect x="3" y="13.5" width="7.5" height="7.5" rx="3.75"/>
+                        <polygon points="17.25,13.5 21,21 13.5,21"/>
+                    </svg>
+                </div>
+
+                <div>
+                    <div class="brand-name">TECHOPS <span>OS</span></div>
+                    <div class="brand-subtitle">B2B Engineering Infrastructure</div>
+                </div>
+            </div>
+
+            <div class="live-badge">
+                <span class="live-dot"></span> v1.0 LIVE
+            </div>
+        </header>
+
+        <div class="login-content">
+
+            <div class="intro">
+                <p class="eyebrow">DEDICATED B2B WORKSPACE</p>
+
+                <h1>CLIENT COMMAND <span>PORTAL</span></h1>
+
+                <p class="description">
+                    Sign in with your provisioned workspace password
+                    or request an instant single-use magic link.
+                </p>
+            </div>
+
+            <!-- AUTH TABS -->
+            <div class="auth-tabs">
+                <button class="tab active" type="button">
+                    Workspace Password
+                </button>
+
+                <button class="tab" type="button">
+                    1-Click Magic Link
+                </button>
+            </div>
+
+            <!-- FORM -->
+            <form>
+
+                <!-- EMAIL -->
+                <div class="form-group">
+
+                    <div class="label-row">
+                        <label for="work-email">Work Email</label>
+                        <button class="text-button" type="button">
+                            Use Demo Client
+                        </button>
+                    </div>
+
+                    <div class="input-box">
+                        <span class="input-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8"/>
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            </svg>
+                        </span>
+
+                        <input
+                            type="email"
+                            id="work-email"
+                            placeholder="client@company.com"
+                            value="aarav.mehta@finedge.in"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="form-group">
+
+                    <div class="label-row">
+                        <label for="password">Workspace Password</label>
+                        <button class="text-button reset-button" type="button">
+                            Reset password?
+                        </button>
+                    </div>
+
+                    <div class="input-box">
+                        <span class="input-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <rect x="4" y="11" width="16" height="10" rx="2"/>
+                                <path d="M8 11V7a4 4 0 018 0v4"/>
+                            </svg>
+                        </span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="••••••••••••"
+                            value="FinEdge@2026"
+                        >
+
+                        <span class="eye-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- SESSION -->
+                <div class="session-row">
+
+                    <label class="checkbox-label">
+                        <input type="checkbox" checked>
+                        <span>Keep session active</span>
+                    </label>
+
+                    <span class="role">ROLE: CLIENT</span>
+                </div>
+
+                
+                <!-- CTA -->
+                <button type="submit" class="login-button">
+                    AUTHENTICATE SESSION <span>→</span>
+                </button>
+
+            </form>
+
+            <!-- STATUS -->
+            <div class="status-box">
+                <div class="status-text">
+                    <span class="pulse-dot"></span>
+                    VERIFYING CREDENTIALS...
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="login-footer">
+         <i class="material-icons">&#xe899;</i>
+            Provisioned access only. Contact your Delivery Lead for credential resets.
+        </footer>
+
+    </section>
+
+    <!-- RIGHT SHOWCASE -->
+    <section class="showcase-panel">
+
+        <!-- SYSTEM STATUS -->
+        <div class="system-status">
+            <div class="system-pill">
+                <span class="live-dot"></span>
+                ALL SYSTEMS OPERATIONAL // 99.98% UPTIME
+            </div>
+
+            <span class="encryption">TLS 1.3 ENCRYPTED</span>
+        </div>
+
+        <!-- CLIENT PASS -->
+        <div class="tilt-stage">
+
+            <div class="pass-card">
+
+                <div class="card-glow"></div>
+
+                <!-- CARD HEADER -->
+                <div class="pass-header">
+
+                    <div class="pass-title">
+                        <span class="live-dot"></span>
+                        VERIFIED CLIENT PASS
+                    </div>
+
+                    <span class="hash">
+                        SHA-256: 9F8A...C41E
+                    </span>
+                </div>
+
+                <!-- VAULT -->
+                <div class="vault">
+
+                    <svg viewBox="0 0 360 215"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <defs>
+                            <linearGradient id="topFace" x1="180" y1="26" x2="180" y2="104">
+                                <stop offset="0%" stop-color="#E5FF66"/>
+                                <stop offset="55%" stop-color="#C8FF00"/>
+                                <stop offset="100%" stop-color="#8FD000"/>
+                            </linearGradient>
+
+                            <linearGradient id="leftFace" x1="108" y1="68" x2="180" y2="170">
+                                <stop offset="0%" stop-color="#2A2A2A"/>
+                                <stop offset="100%" stop-color="#1A1A1A"/>
+                            </linearGradient>
+
+                            <linearGradient id="rightFace" x1="180" y1="68" x2="252" y2="170">
+                                <stop offset="0%" stop-color="#1A1A1A"/>
+                                <stop offset="100%" stop-color="#050606"/>
+                            </linearGradient>
+
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="8"/>
+                            </filter>
+                        </defs>
+
+                        <!-- BASE -->
+                        <polygon
+                            points="180,140 288,178 180,208 72,178"
+                            fill="#050606"
+                            stroke="#C8FF00"
+                            stroke-opacity=".35"
+                        />
+
+                        <polygon
+                            points="180,148 262,178 180,200 98,178"
+                            fill="#1A1A1A"
+                            stroke="#8FD000"
+                            stroke-opacity=".6"
+                        />
+
+                        <!-- CUBE -->
+                        <g class="cube">
+
+                            <polygon
+                                points="110,72 180,106 180,174 110,140"
+                                fill="url(#leftFace)"
+                                stroke="#D9D9D9"
+                                stroke-opacity=".24"
+                            />
+
+                            <polygon
+                                points="250,72 180,106 180,174 250,140"
+                                fill="url(#rightFace)"
+                                stroke="#C8FF00"
+                                stroke-opacity=".35"
+                            />
+
+                            <polygon
+                                points="180,38 250,72 180,106 110,72"
+                                fill="url(#topFace)"
+                            />
+
+                            <!-- INNER LOCK -->
+                            <polygon
+                                points="180,53 218,72 180,91 142,72"
+                                fill="#050606"
+                            />
+
+                            <polygon
+                                points="180,61 202,72 180,83 158,72"
+                                fill="#1A1A1A"
+                                stroke="#C8FF00"
+                                stroke-width="1.5"
+                            />
+
+                            <circle cx="180" cy="72" r="4.5" fill="#C8FF00"/>
+
+                            <!-- CIRCUITS -->
+                            <line x1="126" y1="100" x2="162" y2="118"
+                                  stroke="#C8FF00" stroke-opacity=".65" stroke-width="2"/>
+
+                            <line x1="126" y1="112" x2="152" y2="125"
+                                  stroke="#F5F3EF" stroke-opacity=".25" stroke-width="2"/>
+
+                            <line x1="234" y1="100" x2="198" y2="118"
+                                  stroke="#C8FF00" stroke-opacity=".85" stroke-width="2"/>
+
+                            <line x1="234" y1="112" x2="208" y2="125"
+                                  stroke="#8FD000" stroke-opacity=".45" stroke-width="2"/>
+                        </g>
+
+                        <!-- SATELLITE -->
+                        <polygon points="62,88 78,96 62,104 46,96" fill="#C8FF00"/>
+                        <polygon points="298,84 314,92 298,100 282,92" fill="#F5F3EF"/>
+
+                    </svg>
+
+                </div>
+
+                <!-- CARD FOOTER -->
+                <div class="card-footer">
+
+                    <div>
+                        <div class="meta-label">Workspace Tenant</div>
+                        <div class="meta-value">FINEDGE CORP // ISOLATED</div>
+                    </div>
+
+                    <div class="meta-right">
+                        <div class="meta-label">SOW Lock</div>
+                        <div class="meta-value lime">v1.0 VERIFIED</div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- TELEMETRY -->
+        <div class="telemetry">
+
+            <div class="telemetry-left">
+                <span class="live-dot"></span>
+                <span>SPRINT 02 // <strong>68% LIVE</strong></span>
+            </div>
+
+            <div class="telemetry-right">
+                <span class="shield">✓</span>
+                ENCRYPTED VAULT // <strong>ACTIVE</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FIGMA SPECS -->
+<button class="figma-button" type="button">
+    <span class="live-dot"></span>
+    Figma Specs
+</button>
+
 </body>
 </html>
